@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Set up JSON Server",
+      "description": "Verify db.json endpoint on port 3001",
+      "priority": "High",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Connect Axios CRUD",
+      "description": "Test GET, POST, PATCH, and DELETE requests",
+      "priority": "Medium",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "title": "Add SweetAlert2 Confirmations",
+      "description": "Prompt before deleting a task",
+      "priority": "Low",
+      "completed": false
+    }
+  ]
+}
